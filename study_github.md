@@ -3,16 +3,22 @@
 ## 初期のdirectory構成
 workspaces/MY_CODESPACE_TEST
 
-github側のdirectry名を修正の上、立ち上げ隅のcodespaceを立ち上げると、修正が反映されない。<br>
-そのときはgit pushの上、workspaceを作成し直すと修正される。
+GitHub 側の directory 名を修正した後、既に起動済みの Codespace をそのまま使うと、修正が反映されない場合がある。<br>
+
+その場合は以下の手順を取る。
+1. 変更内容を git push する
+2. Codespace を作り直す（新規 workspace を作成）
+→ これで修正が反映される
 
 ## git init
-- git initで初期化すると.gitが作成される。.gitに管理する情報が提示される。
+- `git init` でリポジトリを初期化すると `.git` ディレクトリが作成される
+- `.git` 以下に Git が管理する各種情報（HEAD, config, objects など）が格納される。<br>
 
 ## git commitまでの流れ、これでローカル側にcommitされる
-README.mdはgithub側の機能で作った方が無難だが作ってみた<br>
-1. VSCODE(Codespace)内の画面でREADME.md作成。
-2. git statusで状態を確認<br>
+※ README.md は GitHub 側の機能で作成する方が無難だが、今回は手動作成を試した。<br>
+
+1. VS Code（Codespace）上で README.md を作成
+2. `git status` で状態を確認
 
 **terminalでは以下が表示される**
 ```
@@ -22,9 +28,16 @@ Untracked files:
   (use "git add <file>..." to include in what will be committed)
         README.md
 ```
-3. git add README.mdでindex (Staging)を行う
-   複数ファイルを修正したときは　git add --all
-4. git commit -m "initial commmit"でstagingされたファイルをコミット
+この状態は以下を意味する。
+- まだ commit は一度も行われていない
+- README.md は存在するが Git 管理下には入っていない（Untracked）
+
+次のステップとして以下を行う。
+```
+git add README.md
+git commit -m "add README"
+```
+これで README.md がローカルリポジトリに commit される。
 
 ## git branchでブランチを作成
 1. git branch <branch name>
