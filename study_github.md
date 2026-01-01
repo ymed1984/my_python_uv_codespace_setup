@@ -22,6 +22,8 @@ Untracked files:
 3. git add README.mdでindex (Staging)を行う
 4. git commit -m "initial commmit"でstagingされたファイルをコミット
 
+test
+
 ## git branchでブランチを作成
 1. git branch <branch name>
 2. git switch <branch name>
