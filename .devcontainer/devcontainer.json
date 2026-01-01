@@ -6,12 +6,13 @@
 
     // uv キャッシュを永続化
     "mounts" : [
-        "source=uv-cache, target=/home/vscode/.cache/uv, type=volume"
+        "source=uv-cache,target=/home/vscode/.cache/uv,type=volume"
     ],
     "containerEnv": {
         "UV_CACHE_DIR": "/home/vscode/.cache/uv"
     },
     // 初回もしくは再ビルド時にuv lockfileを同期する
+    "onCreateCommand": "sudo mkdir -p /home/vscode/.cache/uv && sudo chown -R vscode:vscode /home/vscode/.cache/uv",
     "postCreateCommand": "uv sync --locked",
 
     "customizations": {
