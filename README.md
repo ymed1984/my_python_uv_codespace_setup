@@ -6,10 +6,7 @@ project
 │   study_github.md    
 │   .gitignore
 │   
-└───folder1
-│   │   file011.txt
-│   │   file012.txt
-│   │
+└───src
 │   └───subfolder1
 │       │   file111.txt
 │       │   file112.txt

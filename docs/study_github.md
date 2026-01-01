@@ -1,4 +1,4 @@
-# 勉強した手順を記録
+# 勉強した手順を記載
 
 ## 初期のdirectory構成
 workspaces/MY_CODESPACE_TEST
@@ -43,6 +43,7 @@ git commit -m "add README"
 1. git branch <branch name>
 2. git switch <branch name>
 で作成可能。例えば<branch name>はnewbranchなどの適当な名前で。
+まとめて実施するなら`git switch -c <branch name>`でまとめて作成可能。
 
 ## git mergeをしてみる
 1. git switch main
@@ -66,6 +67,7 @@ Fast-forward
 fastforwardでしたくない場合は以下で実施。
 1. git switch main
 2. git merge --no-ff newbranch2
+なんかしっくりこない。
 
 ## git merge --squash <branch name>
 これまでの修正をマージする
