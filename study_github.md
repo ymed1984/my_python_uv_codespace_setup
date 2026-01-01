@@ -26,3 +26,12 @@ Untracked files:
 1. git branch <branch name>
 2. git switch <branch name>
 で作成可能
+
+## git mergeをしてみる
+1. git switch main 
+2. git merge newbranch
+でfast-forwardで展開可能。
+fastforwardでしたくない場合は
+
+1. git switch main
+2. git merge --no-ff newbranch2
