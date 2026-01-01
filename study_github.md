@@ -36,6 +36,8 @@ fastforwardでしたくない場合は以下で実施します。
 1. git switch main
 2. git merge --no-ff newbranch2
 
+## git merge --squash <branch name>
+
 ## remote repository
 1. git fetch
 2. git merge
@@ -46,9 +48,9 @@ fastforwardでしたくない場合は以下で実施します。
 
 ## 多人数開発の時の最低限のアプローチ
 #### 以下手順で進めましょう
-1. publicなrepositoryを自分環境に移動 forkとよぶ
-2. forkしたrepositoryを以下で自分のlocal repositoryに入れる
+1. publicなrepositoryを自分環境に移動 forkとよぶ。
+2. forkしたrepositoryを以下で自分のlocal repositoryに入れる。
 `git clone https://xxxx `
 3. 同じように修正、staging、committしてローカルrepositoryにて
 4. pushして自分の環境を
-5. 修正インプットをする、これをpull requestと呼ぶ
+5. 修正インプットをする、これをpull requestと呼ぶ。
