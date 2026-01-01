@@ -37,6 +37,7 @@ fastforwardでしたくない場合は以下で実施します。
 2. git merge --no-ff newbranch2
 
 ## git merge --squash <branch name>
+これまでの修正をマージする
 
 ## remote repository
 1. git fetch
