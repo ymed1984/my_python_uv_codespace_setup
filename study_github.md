@@ -6,7 +6,7 @@ workspaces/MY_CODESPACE_TEST
 ## git init
 - git initで初期化すると.gitが作成される。.gitに管理する情報が提示される
 
-## git commitまでの流れ、これでローカル側にcommitされる
+## git commitまでの流れ、これでローカル側にcommitされる。
 README.mdはgithub側の機能で作った方が無難だが作ってみた<br>
 1. VSCODE(Codespace)内の画面でREADME.md作成
 2. git statusで状態を確認<br>
@@ -21,8 +21,6 @@ Untracked files:
 ```
 3. git add README.mdでindex (Staging)を行う
 4. git commit -m "initial commmit"でstagingされたファイルをコミット
-
-test
 
 ## git branchでブランチを作成
 1. git branch <branch name>
