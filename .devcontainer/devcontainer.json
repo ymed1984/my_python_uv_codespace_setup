@@ -1,15 +1,15 @@
 // .devcontainer/devcontainer.json
 {
-    "name": "codespaces-uv",
+    "name": "my_python_uv_codespace_setup",
     "build": { "dockerfile": "Dockerfile"},
 
 
     // uv キャッシュを永続化
     "mounts" : [
-        "source=uv-cashe, target=/home/vscode/.cashe/uv, type=volume"
+        "source=uv-cache, target=/home/vscode/.cache/uv, type=volume"
     ],
     "containerEnv": {
-        "UV_CASHE_DIR": "home/vscode/.cashe/uv"
+        "UV_CACHE_DIR": "/home/vscode/.cache/uv"
     },
     // 初回もしくは再ビルド時にuv lockfileを同期する
     "postCreateCommand": "uv sync --locked",
