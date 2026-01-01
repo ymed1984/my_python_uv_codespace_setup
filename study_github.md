@@ -35,7 +35,7 @@ Untracked files:
 1. git switch main 
 2. git merge newbranch
 でfast-forwardで展開可能。
-fastforwardでしたくない場合は以下で実施します。
+fastforwardでしたくない場合は以下で実施。
 1. git switch main
 2. git merge --no-ff newbranch2
 
@@ -46,7 +46,6 @@ fastforwardでしたくない場合は以下で実施します。
 1. git fetch
 2. git merge
 これをgit pullと合わせていう。
-
 - git push
 情報をgithubのremote repositoryにをあげる。個人開発としてはこれで良い。
 
@@ -57,4 +56,5 @@ fastforwardでしたくない場合は以下で実施します。
 `git clone https://xxxx `
 3. 同じように修正、staging、committしてローカルrepositoryにて
 4. pushして自分の環境を
-5. 修正インプットをする、これをpull requestと呼ぶ。│   
+5. 修正インプットをする、これをpull requestと呼ぶ。│  
+まあこの程度を理解しておけば、会話には参加できる。我々がこの作業をすることはあまりないかも。
