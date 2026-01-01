@@ -7,7 +7,7 @@ workspaces/MY_CODESPACE_TEST
 - git initで初期化すると.gitが作成される。.gitに管理する情報が提示される
 
 ## git commitまでの流れ、これでローカル側にcommitされる
-README.mdはgithub側の機能で作った方が無難だが作ってみる<br>
+README.mdはgithub側の機能で作った方が無難だが作ってみた<br>
 1. VSCODE(Codespace)内の画面でREADME.md作成。
 2. git statusで状態を確認<br>
 
