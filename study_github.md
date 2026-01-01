@@ -7,11 +7,11 @@ workspaces/MY_CODESPACE_TEST
 - git initで初期化すると.gitが作成される。.gitに管理する情報が提示される
 
 ## git commitまでの流れ、これでローカル側にcommitされる
-README.mdはgithub側の機能で作った方が無難だが作ってみた<br>
-1. VSCODE(Codespace)内の画面でREADME.md作成
+README.mdはgithub側の機能で作った方が無難だが作ってみる<br>
+1. VSCODE(Codespace)内の画面でREADME.md作成。
 2. git statusで状態を確認<br>
 
-terminal
+**terminalでは以下が表示される**
 ```
 @ymed1984 ➜ /workspaces/My_Codespace_Test (newbranch) $ git status
 On branch newbranch
@@ -20,18 +20,35 @@ Untracked files:
         README.md
 ```
 3. git add README.mdでindex (Staging)を行う
+   複数ファイルを修正したときは　git add --all
 4. git commit -m "initial commmit"でstagingされたファイルをコミット
 
 ## git branchでブランチを作成
 1. git branch <branch name>
 2. git switch <branch name>
-で作成可能
+で作成可能。例えば<branch name>はnewbranchなどの適当な名前で。
 
 ## git mergeをしてみる
 1. git switch main 
 2. git merge newbranch
 でfast-forwardで展開可能。
-fastforwardでしたくない場合は
-
+fastforwardでしたくない場合は以下で実施します。
 1. git switch main
 2. git merge --no-ff newbranch2
+
+## remote repository
+1. git fetch
+2. git merge
+これをgit pullと合わせていう
+
+- git push
+情報をgithubのremote repositoryにをあげる。個人開発としてはこれで良い。
+
+## 多人数開発の時の最低限のアプローチ
+#### 以下手順で進めましょう
+1. publicなrepositoryを自分環境に移動 forkとよぶ
+2. forkしたrepositoryを以下で自分のlocal repositoryに入れる
+`git clone https://xxxx `
+3. 同じように修正、staging、committしてローカルrepositoryにて
+4. pushして自分の環境を
+5. 修正インプットをする、これをpull requestと呼ぶ
