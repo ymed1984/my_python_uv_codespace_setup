@@ -32,8 +32,23 @@ Untracked files:
 で作成可能。例えば<branch name>はnewbranchなどの適当な名前で。
 
 ## git mergeをしてみる
-1. git switch main 
+1. git switch main
+```
+@ymed1984 ➜ /workspaces/my_python_uv_codespace_setup (newbranch) $ git switch main 
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+```
 2. git merge newbranch
+```
+@ymed1984 ➜ /workspaces/my_python_uv_codespace_setup (main) $ git merge newbranch 
+Updating e15a288..4be5653
+Fast-forward
+ .gitignore      |  0
+ README.md       |  8 +++-----
+ study_github.md | 15 +++++++++------
+ 3 files changed, 12 insertions(+), 11 deletions(-)
+ create mode 100644 .gitignore
+```
 でfast-forwardで展開可能。
 fastforwardでしたくない場合は以下で実施。
 1. git switch main
