@@ -3,8 +3,11 @@
 ## 初期のdirectory構成
 workspaces/MY_CODESPACE_TEST
 
+github側のdirectry名を修正の上、立ち上げ隅のcodespaceを立ち上げると、修正が反映されない。<br>
+そのときはgit pushの上、workspaceを作成し直すと修正される。
+
 ## git init
-- git initで初期化すると.gitが作成される。.gitに管理する情報が提示される
+- git initで初期化すると.gitが作成される。.gitに管理する情報が提示される。
 
 ## git commitまでの流れ、これでローカル側にcommitされる
 README.mdはgithub側の機能で作った方が無難だが作ってみた<br>
@@ -42,16 +45,16 @@ fastforwardでしたくない場合は以下で実施します。
 ## remote repository
 1. git fetch
 2. git merge
-これをgit pullと合わせていう
+これをgit pullと合わせていう。
 
 - git push
 情報をgithubのremote repositoryにをあげる。個人開発としてはこれで良い。
 
 ## 多人数開発の時の最低限のアプローチ
-#### 以下手順で進めましょう
+#### 以下手順で進める。位がわかれば良い。
 1. publicなrepositoryを自分環境に移動 forkとよぶ。
 2. forkしたrepositoryを以下で自分のlocal repositoryに入れる。
 `git clone https://xxxx `
 3. 同じように修正、staging、committしてローカルrepositoryにて
 4. pushして自分の環境を
-5. 修正インプットをする、これをpull requestと呼ぶ。
+5. 修正インプットをする、これをpull requestと呼ぶ。│   

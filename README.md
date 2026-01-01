@@ -4,7 +4,8 @@
 project
 │   README.md
 │   study_github.md    
-│
+│   .gitignore
+│   
 └───folder1
 │   │   file011.txt
 │   │   file012.txt
@@ -18,6 +19,3 @@ project
     │   file021.txt
     │   file022.txt
 ```
-
-## next modification
-## next modification
