@@ -1,6 +1,7 @@
-## Explanation .devcontainer
+## Explanation of contents in .devcontainer
 
 ### .devcontainer/devcontainer.json
+
 ```
 {
     "name": "my_python_uv_codespace_setup",
@@ -33,9 +34,9 @@
     "remoteUser": "vscode"
 }
 ```
-**設定の際に気になったところ**
+**作成時の工夫**
 "build", ビルドは別のDockerfileを参照している。以下に記載。<br>
-"containerEnv.UV_LINK_MODE", 実施しないと以下のwarningがでてうざい。<br>
+"containerEnv.UV_LINK_MODE", 実施しないと以下のwarningがでて面倒だったので対応。<br>
 
 ```
 warning: Failed to hardlink files; falling back to full copy. This may lead to degraded performance.
@@ -44,6 +45,10 @@ warning: Failed to hardlink files; falling back to full copy. This may lead to d
 ```
 
 ### Dockerfile
+基本的には以下リンクを参照して確認されると良い。<br>
+[devcontainer Reference](https://containers.dev/implementors/json_reference/)
+[Dockerfile Reference](https://docs.docker.com/reference/dockerfile/)
+
 ```
 # .devcontainer/Dockerfile
 FROM mcr.microsoft.com/devcontainers/python:1-3.12-bookworm
@@ -53,3 +58,5 @@ RUN curl -LsSf https://astral.sh/uv/install.sh \
 
 RUN uv --version
 ```
+**To be modified** <br>
+二行目はcurlで引っ張ってきたinstall用のscriptを実行しているのでセキュリティ上微妙かも。社内のから使用の場合はうまく動作しないかもしれない。

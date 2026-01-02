@@ -1,18 +1,26 @@
 # my_python_uv_codespace_setup
-## direcotry
+## Explanation
+　Codespaces用のPython環境設定用Template <br>
+　誰でも使用可能。
+
+## direcotry Tree
  ```
 project
 │   README.md
-│   study_github.md    
 │   .gitignore
+│   .pyproject.toml
+│   .uv.lock 
+│   
+│───.devcontainer
+│   │   devcontainer.json
+│   │   Dockerfile
 │   
 └───src
-│   └───subfolder1
-│       │   file111.txt
-│       │   file112.txt
-│       │   ...
+│   └───main
+│       │   main.py
 │   
-└───folder2
-    │   file021.txt
-    │   file022.txt
+│───tests
+│
+└───docs
+
 ```
